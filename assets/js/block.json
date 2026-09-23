@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 2,
+  "name": "bacon-ipsum/generator",
+  "title": "Bacon Ipsum",
+  "category": "text",
+  "description": "Generate meaty lorem ipsum placeholder text. Editable after generation.",
+  "textdomain": "bacon-ipsum",
+  "editorScript": "file:./block.js",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "attributes": {
+    "type": {
+      "type": "string",
+      "default": "all-meat"
+    },
+    "paras": {
+      "type": "number",
+      "default": 3
+    },
+    "startWithLorem": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "keywords": ["lorem", "ipsum", "placeholder", "bacon", "text"]
+}
